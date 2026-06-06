@@ -1,17 +1,26 @@
-<div align="center">
+hi! i'm norton i use any prns but i prefer she/they more
 
-![hi](https://cdn.discordapp.com/attachments/1306215844556046410/1482534940800454716/Untitled67_20260315081837.png?ex=69b74dc2&is=69b5fc42&hm=51a9f167346c60c313fd5b2b2d2ddbc90a2d8d45ee9e00442cc362bfbdf46e73&)
+please be responsible with what you say/do around me since i am an __adult__
 
-$\color{#C0D4D4}{\textsf{Conqueror of the Century's End}}$<br>
+i value internet safety and security towards anyone i talk to very seriously
 
-$\color{#C0D4D4}{\textsf{i love making new friends so idm at all}}$<br>
+therefore if you ever feel uncomfortable whenever i speak/joke to you:
 
-$\color{#C0D4D4}{\textsf{if you try starting a conversation with me lalala}}$<br>
+**PLLLSSS👀👀👀👀👀INFORM👀👀👀👀👀ME👀👀👀BEFOREHAND👀👀👀👀**
 
-$\color{#C0D4D4}{\textsf{sorry i neve rgtot to actuallh}}$<br>
+.
 
-$\color{#C0D4D4}{\textsf{make this look aesthetic,,...}}$<br>
+very open to socializing so i don't mind if you attempt to strike up a convo with me
 
-$\color{#C0D4D4}{\textsf{ID RATHER MAKE THIS }}$<br>
+even if i seem afk or when i'm with friends🥺🥺🥺🥺 do note hwowever that i will respond late inconsistently
 
-$\color{#C0D4D4}{\textsf{LOOK SIMEPL THAN LEARN CODING??.. anyways hi}}$<br>
+
+.
+
+
+
+below is my gfx commission page [ open 24/7]
+
+https://docs.google.com/document/d/1t5mQFggEz0gX7lHLe0a4eJelMpBjW3g62W67YLpffWo/edit?usp=drivesdk
+
+whisp me to order or through dm'ing via discord; questions shall be moved there as well ok?
