@@ -19,7 +19,7 @@ even if i seem afk or when i'm with friends🥺🥺🥺🥺 do note hwowever tha
 
 
 
-below is my gfx commission page [ open 24/7]
+below is my gfx commission page [closed]
 
 https://docs.google.com/document/d/1t5mQFggEz0gX7lHLe0a4eJelMpBjW3g62W67YLpffWo/edit?usp=drivesdk
 
