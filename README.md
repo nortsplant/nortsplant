@@ -10,9 +10,9 @@ therefore if you ever feel uncomfortable whenever i speak/joke to you:
 
 .
 
-very open to socializing so i don't mind if you attempt to strike up a convo with me
+very open to socializing so i don't mind if you strike up a convo with me
 
-even if i seem afk or when i'm with friends🥺🥺🥺🥺 do note hwowever that i will respond late inconsistently
+even when i seem afk or i'm with friends🥺🥺🥺🥺 do note hwowever that i will respond late inconsistently
 
 
 .
