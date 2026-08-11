@@ -13,7 +13,7 @@
 <img src="https://cdn.discordapp.com/attachments/1306215844556046410/1536570992539996271/Untitled270_20260811110422.png?ex=6a7be2c0&is=6a7a9140&hm=bb798290c08fdfdc0ab84e062f8c5341427e280a19a2f0b3a1157ae958c1c557&" width="200">
 <p>very social‎; feel free to talk to me anytime, whether i'm offtab or with friends. i'm an adult so please iwc / interact with care
 
-hi @goblin @rodger @jam @victor + other friends who don't have github. GOD
+hi @tranky @goblin @rodger @jam @victor + all my other friends who don't have github. GOD
 </a></p>
 <p align="center">
 </p> 
