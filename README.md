@@ -14,6 +14,8 @@
 <p>very social‎; feel free to talk to me anytime, whether i'm offtab or with friends. 
 
   i'm an adult so please iwc / interact with care
+
+  @mizroxeater is my spam account
 </a></p>
 <p align="center">
 </p> 
