@@ -4,7 +4,7 @@
     "still, the devil will be waiting."
     <br>‎ <br>
 </samp>
-  <img src="https://cdn.discordapp.com/attachments/1306215844556046410/1536573954389704804/Untitled270_20260811111514.png?ex=6ae40c02&is=6ae2ba82&hm=6f89beff0f134a79e5935622a571e93d57c822d0d5a820de439f43c9d3667d19&" width="200">
+  <img src="https://cdn.discordapp.com/attachments/1306215844556046410/1536573954389704804/Untitled270_20260811111514.png?ex=6b235402&is=6b220282&hm=fad88ad3c920da58213bd0460443889990ab13c1cb1431e86fd66de969d336e4&" width="200">
 </p>
 <details align="center">
 <summary> <b> <samp> 𖹭 </samp></b></summary>
